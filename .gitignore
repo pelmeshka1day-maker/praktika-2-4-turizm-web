@@ -1,0 +1,10 @@
+﻿# Delphi - vremennye i sobrannye fajly
+__history/
+*.local
+*.identcache
+*.dcu
+*.dll
+*.exe
+Win32/
+Win64/
+*.~*
